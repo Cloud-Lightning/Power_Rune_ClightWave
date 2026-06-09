@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Clight</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.clight.gateway</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Clight Gateway uses Bluetooth LE to send commands to the ESP32-C3 gateway.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Clight Gateway uses the local network to send commands to the ESP32-C3 gateway.</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
